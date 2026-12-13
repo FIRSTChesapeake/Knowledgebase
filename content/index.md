@@ -18,7 +18,10 @@ Documentation for the platform that turns event livestreams into published match
 ****
 
 
-> [!summary] Knowledgebase version 27.1.0 (updated 10/11/2026)
+> [!summary] Knowledgebase version 27.2.0 (updated 12/12/2026)
+> Changes from v27.1.0:
+> - Updated the Event Streaming Management manual for the latest platform release: setting up YouTube and configuring many events at once, quiet hours, the setup-day recording switch, Livestream Plus, Event Information Video, Inspection Status and Diagnostic sign displays, the signage proxy for official pit displays, FTC playoff clips and links to FIRST's match pages, YouTube quota and the Usage page, the OBS plugin's automatic updates, FTC scoring overlay, automatic scene switching and test clock, and a new System Administration page on the System HUD and the phone view.
+> 
 > Changes from v26.11.0:
 > - Added an article on [[Scoring Server Setup]], specifically the (now-required) static IP address configuration. Since this marks configuration changes specifically related to the upcoming FTC 2026-2027 season, bumped the major version number.
 >   
