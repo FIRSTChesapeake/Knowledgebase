@@ -17,8 +17,9 @@ you're looking for day-to-day use of the platform instead, see
 
 1. [[Event-Streaming-Management/System-Administration/1. Architecture Overview|Architecture Overview]] — the services, the job queue pipeline, how the YouTube restream reads the stream and finds its destination, live preview, the event status lifecycle, and operation modes.
 2. [[Event-Streaming-Management/System-Administration/2. System Settings Reference|System Settings Reference]] — every tab of the system admin Settings page.
-3. [[Event-Streaming-Management/System-Administration/3. Monitoring and Troubleshooting|Monitoring and Troubleshooting]] — status, logs, jobs, and reading health-check banners.
+3. [[Event-Streaming-Management/System-Administration/3. Monitoring and Troubleshooting|Monitoring and Troubleshooting]] — the Dashboard, logs, jobs, usage and YouTube quota, clip timings, and reading health-check banners.
 4. [[Event-Streaming-Management/System-Administration/4. System Admins and Test Mode|System Admins and Test Mode]] — cross-client access, actions only system admins can take, and rehearsing the pipeline safely.
+5. [[Event-Streaming-Management/System-Administration/5. System HUD and Phone View|System HUD and Phone View]] — the System HUD on a sign or in a browser, the phone view, and how they compare with an event's Diagnostic sign display.
 
 Deployment, secrets and network-security details are documented in the kube-match-splitter
 repository's `DEPLOYMENT.md`, for people with repository access.

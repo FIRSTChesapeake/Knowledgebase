@@ -51,6 +51,10 @@ The platform's web dashboard is at [splitter.firstchs.org](https://splitter.firs
 
 # Getting Help
 
+Every page of the web dashboard has a **Report a problem** link in the left sidebar. The sign-in
+page and the privacy page have one too. It opens a short report form. When you're signed in, the
+form already knows who you are and which page you were on, so you don't have to describe that.
+
 If a guide in this section doesn't cover what you're seeing, or something looks broken, contact
 *FIRST* Chesapeake technology support at
 [technology@firstchesapeake.org](mailto:technology@firstchesapeake.org).

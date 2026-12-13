@@ -25,8 +25,9 @@ Admins. Every other page is visible to all members, with controls a role can't u
    pre/post-roll — that's system-admin-managed).
 5. [[Event-Streaming-Management/Client-Administration/5. OBS Plugin Devices|OBS Plugin Devices]] —
    downloading and installing the plugin, pairing and revoking devices.
-6. [[Event-Streaming-Management/Client-Administration/6. Event Configuration Reference|Event Configuration Reference]] — a field-by-field reference for event setup: stream window,
-   livestream target and broadcast days, locked fields.
+6. [[Event-Streaming-Management/Client-Administration/6. Event Configuration Reference|Event Configuration Reference]] — a field-by-field reference for event setup: basics (including sending match video links to
+   *FIRST*), stream window, livestream target and broadcast days, the event's Signage tab, and locked
+   fields.
 
 Broadcast days themselves (adding days, creating and replacing YouTube broadcasts) are run by
 **Users** on event day; the full procedure is in

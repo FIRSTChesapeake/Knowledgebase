@@ -16,11 +16,13 @@ after an event. If you're looking for the OBS/hardware setup instead, see
 2. [[Event-Streaming-Management/Operators/2. Managing Events|Managing Events]] — finding and
    configuring an event before it goes live.
 3. [[Event-Streaming-Management/Operators/3. Running a Live Event|Running a Live Event]] — the
-   event control center: status, controls, and the live preview.
+   event control center: status, controls (including quiet hours), the live preview and the match
+   list.
 4. [[Event-Streaming-Management/Operators/4. OBS Plugin Guide|OBS Plugin Guide]] — pairing OBS to
-   the platform and using the live dock.
+   the platform, using the live dock, plugin settings, updates and the FTC scoring-system features.
 5. [[Event-Streaming-Management/Operators/5. Clips, Uploads and Signage|Clips, Uploads and Signage]]
-   — reviewing what gets published and running signage displays.
+   — reviewing what gets published and running signage displays, including the Livestream,
+   Diagnostic and other sign displays.
 6. [[Event-Streaming-Management/Operators/6. Troubleshooting|Troubleshooting]] — common warnings
    and what to do about them.
 7. [[Event-Streaming-Management/Operators/7. Your First Event|Your First Event]] — a day-before/
@@ -38,7 +40,9 @@ after an event. If you're looking for the OBS/hardware setup instead, see
 >    [[Event-Streaming-Management/Operators/2. Managing Events|Managing Events]]).
 > 2. Pair OBS with the platform if you haven't already (see
 >    [[Event-Streaming-Management/Operators/4. OBS Plugin Guide|OBS Plugin Guide]]), and select the
->    event for today.
+>    event for today. With the plugin, the **Test clock** button puts a test-clock scene on the air
+>    so you can check picture and sound (see
+>    [[Event-Streaming-Management/Operators/4. OBS Plugin Guide#Test Clock Scene|Test Clock Scene]]).
 > 3. Start streaming in OBS. If your event restreams, then once the stream is online click
 >    **Start Push**, wait for the **YT Restream** row to read **Ready for Live**, then click
 >    **Go Live** (with a manual restream key there's no Go Live; the row reads **Pushing**). See

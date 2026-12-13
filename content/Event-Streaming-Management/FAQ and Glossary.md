@@ -44,13 +44,27 @@ longer explanation elsewhere, this page links to it rather than repeating it.
   system admins create or unconfigure test events; client members can then configure and run one
   like any other event, except for its stream window. See
   [[Event-Streaming-Management/System-Administration/4. System Admins and Test Mode|System Admins and Test Mode]].
-- **OBS Test Clock** — an unauthenticated browser-source URL a system admin can hand to any
-  operator to sanity-check their OBS video/audio pipeline before a stream, without needing a test
-  event. See
+- **OBS Test Clock** — a running clock page (optionally with color bars and test tones) for
+  checking your OBS video and audio before a stream, with no login or test event needed. With the
+  OBS plugin, the **Test clock** button sets it up as a scene for you; otherwise a system admin
+  gives you its URL for a Browser Source. See
+  [[Event-Streaming-Management/Operators/4. OBS Plugin Guide#Test Clock Scene|Test Clock Scene]] and
   [[Event-Streaming-Management/System-Administration/4. System Admins and Test Mode|System Admins and Test Mode]].
-- **Signage** — physical or web-based displays (pit, queueing, audience, wait-time, or a custom
-  URL) that the platform can drive on a per-event basis. See
+- **Scoring System IP / FTC Score** — on FTC events, the private-network address of the FTC
+  scoring computer, entered in the OBS plugin's settings. The plugin uses it to fill a browser
+  source named **FTC Score** with the score overlay, and the platform uses it for the Inspection
+  Status sign. See
+  [[Event-Streaming-Management/Operators/4. OBS Plugin Guide#FTC Scoring System and Score Overlay|FTC Scoring System and Score Overlay]].
+- **Auto-switch** — on FTC events, the OBS plugin's option to switch OBS scenes by itself as the
+  scorekeeper moves between matches on each field. Off by default; needs OBS 32 or newer. See
+  [[Event-Streaming-Management/Operators/4. OBS Plugin Guide#Automatic Scene Switching (FTC)|Automatic Scene Switching (FTC)]].
+- **Signage** — physical or web-based displays (pit, rankings, queueing, audience, wait-time,
+  livestream, event video, inspection status, diagnostic, or a custom URL) that the platform can
+  drive on a per-event basis. See
   [[Event-Streaming-Management/Operators/5. Clips, Uploads and Signage#Signage|Clips, Uploads and Signage]].
+- **Diagnostic display** — a sign display, paired with a code, that shows the event's live stream
+  and pipeline health at the venue. See
+  [[Event-Streaming-Management/Operators/5. Clips, Uploads and Signage#The Diagnostic Display|The Diagnostic Display]].
 - **Pre-event test** (status `pre_live`) — video is coming in before the event's start time. The
   event shows a "Pre-event test" badge, doesn't restream (unless the event has a setup-day test
   video), and becomes live at the start time. See
@@ -70,6 +84,9 @@ longer explanation elsewhere, this page links to it rather than repeating it.
   event's stream key may publish, plus one day before as a pre-event test. Its times are shown in
   the event's timezone, and **Hide past events** hides an event once its window has ended. See
   [[Event-Streaming-Management/Client-Administration/6. Event Configuration Reference#Stream Window|Event Configuration Reference]].
+- **Quiet hours** — nightly hours, set by system admins, when the platform refuses streams from
+  OBS and stops any running stream. A Client Admin can lift them for one event for tonight. See
+  [[Event-Streaming-Management/Operators/3. Running a Live Event#Quiet Hours|Quiet Hours]].
 - **Completed** — an event that's over. Someone clicks **Complete**, or an in-progress event
   completes itself a grace period (120 minutes by default) after its stream window ends, when
   nothing is recording. A completed event refuses OBS publishes until a Client Admin clicks
@@ -99,6 +116,18 @@ longer explanation elsewhere, this page links to it rather than repeating it.
 > Either works. The plugin fills in your stream server/key and recommended encoder settings for
 > you; without it, you copy the same values manually from the Stream Keys page. See
 > [[Event-Streaming-Management/Operators/4. OBS Plugin Guide|OBS Plugin Guide]].
+
+> [!question]- How do I update the OBS plugin?
+> When a newer version is out, the dock shows a banner and downloads it. Stop streaming and
+> recording, click **Install update**, and accept the Windows prompt. OBS closes, updates and
+> reopens, and your pairing is kept. See
+> [[Event-Streaming-Management/Operators/4. OBS Plugin Guide#Plugin Updates|Plugin Updates]].
+
+> [!question]- Can the plugin switch OBS scenes for me?
+> On FTC events, yes. Enter the scoring computer's address in the plugin's settings, choose a scene
+> for each field, and tick **Auto-switch scenes**. It needs OBS 32 or newer. FRC events don't have
+> this. See
+> [[Event-Streaming-Management/Operators/4. OBS Plugin Guide#Automatic Scene Switching (FTC)|Automatic Scene Switching (FTC)]].
 
 > [!question]- Why can't I click a control that a teammate can click?
 > Every role sees every control. One you can't use is greyed out and says why when you hover over it
